@@ -38,15 +38,16 @@ Courses:
 **MS(r) in EECE, Indian Institute of Technology -- Dharwad**
 *Aug 2024 -- May 2027*
 
-- I have worked with [Prof. Samatha Benedict](https://sites.google.com/iitdh.ac.in/dr-samatha-benedict/bio) (on sensors) and [Prof. Naveen Kadayinti](https://www.iitdh.ac.in/~naveen/) (on circuits) on the problem statement - *Interfacing circuits for Dry electrodes.* These are quite popular in the context of *Wearable Electronics* where comfort is the priority along with reasonable accuracy of bio-potential signal acquisition. For example, a wearable device should be able to resolve the QRS complex of an ECG signal that can flag potential arrhythmias, even though it is not expected to match the medical-grade clarity of a standard 12-lead ECG.
+- I have worked with [Prof. Samatha Benedict](https://sites.google.com/iitdh.ac.in/dr-samatha-benedict/bio) and [Prof. Naveen Kadayinti](https://www.iitdh.ac.in/~naveen/) on the problem statement - *Interfacing circuits for Dry electrodes.* These are quite popular in the context of *Wearable Electronics* where comfort is the priority along with reasonable accuracy of bio-potential signal acquisition. For example, a wearable device should be able to resolve the QRS complex of an ECG signal that can flag potential arrhythmias, even though it is not expected to match the medical-grade clarity of a standard 12-lead ECG.
 
 - Thesis: *A High Input Impedance Chopper Stabilized Amplifier for Interfacing Dry Electrodes* 
-
-  - Proposed an input impedance (Zin) boosting architecture optimized for bio-potential signal acquisition with dry electrodes, featuring an intelligent capacitor reconfiguration strategy within the signal chain.   
-  - The crux of this work is that, it breaks the fundamental charge-discharge cycle(a well known phenomenon) in switch capacitor circuits that degrades the input impedance by making it completely resistive. Instead, it proves that a unique switching pattern among the differential capacitors of the input network, can provide a pure capacitive impedance - thus improving the input impedance significantly. 
-
-- A part of my MS work is in [preprint on arXiv](https://arxiv.org/abs/2606.13129)
-- Patent: "A High Input Impedance Chopper Stabilized Amplifier" -- Indian Patent Application No. 202641027947 (Filed, March 2026)
+  - You can find <a href="{{ '/MSwork/prabhas_thesis.pdf' | relative_url }}">Thesis</a>, <a href="{{ '/MSwork/prabhas_defence_ppt.pdf' | relative_url }}">Slides</a> and [Presentation](https://youtu.be/3uBCYCMMH8U) there.
+  - A part of my MS work is in [preprint on arXiv](https://arxiv.org/abs/2606.13129).
+  - Patent: "A High Input Impedance Chopper Stabilized Amplifier" -- Indian Patent Application No. 202641027947 (Filed, March 2026).
+   - Proposed an input impedance (Zin) boosting architecture optimized for bio-potential signal acquisition with dry electrodes, featuring an intelligent capacitor reconfiguration strategy within the signal chain.   
+   - The crux of this work is that, it breaks the fundamental charge-discharge cycle(a well known phenomenon) in switch capacitor circuits that degrades the input impedance by making it completely resistive. Instead, it proves that a unique switching pattern among the differential capacitors of the input network, can provide a pure capacitive impedance - thus improving the input impedance significantly. 
+  
+  
 - PDK Experience: Hands-on circuit design and physical verification across TSMC 65nm, SCL 180nm, and IHP 130nm
 - FOSS CAD: Explored open-source tool-chains (Xschem, NGspice, Klayout, Magic) for a global collaborative tape-out framework under the IEEE UNICASS initiative 
 - Hobby project: Explored LLMs to automate netlist generation for analog circuits, aiming to accelerate early-stage design cycle. Post my MS tenure, this project is actively handled by undergraduates in our lab.
